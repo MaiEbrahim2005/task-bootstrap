@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=Gilroy:wght@400;500;700&family=Rubik:wght@700&display=swap');
+
+:root {
+
+    --font-family-base: 'Gilroy', sans-serif;
+}
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: var(--font-family-base);
+}
+.hero-section {
+  background-image: url("../images/BG.png"); 
+  background-size: cover;   
+  background-position: center; 
+  background-repeat: no-repeat; 
+  height: 100vh; 
+}
+.text-success.text-uppercase.small.mb-3{
+    margin-top: 110px;
+    margin-bottom: 34px;
+}
+.btn-search{
+    width: 250px;
+    height: 51px;
+}
+.card-img-top1{
+    height: 350px;
+    width: 441px;
+}
+.card-img-top{
+    height: 380px;
+    width: 469px;
+}
+.img-fluid.img-fluid1{
+    height: 520px;
+    width: 600px;
+    margin-right: 70px;
+}
+.img-fluid.img-fluid2{
+    height: 600px;
+    width: 600px;
+}
+.features{
+    padding: 118px 140px  249px 246px;
+}
+.py-5.bg-custom-dark.text-white{
+    height: 795px;
+    width: 1600px;
+}
+.bg-custom-dark {
+    background-color: #161C2D !important;
+}
+.col-12.col-md-5{
+    padding-right: 99px;
+}
+.py-5.bg-white{
+    padding: 536px 114px;
+}
